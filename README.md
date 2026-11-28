@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**anavelezr/anavelezr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ana María 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | Systems Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Systems Engineering student interested in data analysis, data visualization, and transforming data into meaningful insights.
+
+I enjoy exploring data, solving problems, and continuously learning new tools to support data-driven decision-making.
+
+### 🎯 Current Focus
+- Data analysis and exploratory data analysis (EDA)
+- SQL and database management
+- Data visualization and Business Intelligence
+- Building practical data projects
+
+### 🛠️ Tools & Technologies
+- **Languages:** Python, SQL
+- **Data Analysis:** Pandas, NumPy
+- **Visualization & BI:** Power BI, Tableau, Excel
+- **Databases:** PostgreSQL
+- **Tools:** Git, GitHub
+
+### 📂 Projects
+Projects are currently in development. Coming soon!
+
+### 📫 Contact
+- Email: ing.anavelezr@gmail.com
