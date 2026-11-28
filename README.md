@@ -1,11 +1,11 @@
 
 # Hi, I'm Ana María 👋
 
-### Aspiring Data Analyst | Systems Engineering Student
+### Aspiring Data Analyst | Systems and Computing Engineering Student
 
-I'm a Systems Engineering student interested in data analysis, data visualization, and transforming data into meaningful insights.
+I'm a Systems and Computing Engineering student passionate about data analysis, data visualization, and transforming raw data into meaningful insights.
 
-I enjoy exploring data, solving problems, and continuously learning new tools to support data-driven decision-making.
+I enjoy exploring datasets, solving problems, and continuously learning new tools to support data-driven decision-making.
 
 ### 🎯 Current Focus
 - Data analysis and exploratory data analysis (EDA)
